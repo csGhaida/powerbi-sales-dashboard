@@ -23,3 +23,5 @@ This project presents an interactive sales dashboard built in Power BI to analyz
 This project uses a sample sales dataset for educational and portfolio purposes.
 
 ## Screenshots
+<img width="1933" height="1072" alt="pi" src="https://github.com/user-attachments/assets/d83c9e8e-d0bd-4e81-a825-07474fc78c50" />
+<img width="1230" height="691" alt="pii" src="https://github.com/user-attachments/assets/1f5f8f3a-649b-4579-b6db-5fc0dac55def" />
